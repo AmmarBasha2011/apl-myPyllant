@@ -1,0 +1,20 @@
+{
+  "name": "myPyllant",
+  "package": "mypyllant",
+  "version": "1.0.0",
+  "title": "مكتبة myPyllant للغة APL",
+  "description": "مكتبة myPyllant للغة APL. كلمات عربية للغة APL تلف حزمة myPyllant.",
+  "entry": "myPyllant_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mypyllant"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "myPyllant"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-myPyllant"
+}
